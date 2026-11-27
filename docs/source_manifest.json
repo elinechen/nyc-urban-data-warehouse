@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "sales": {
+      "dataset_id": "w2pb-icbu",
+      "endpoint": "https://data.cityofnewyork.us/resource/w2pb-icbu.csv",
+      "landing_page": "https://data.cityofnewyork.us/City-Government/NYC-Citywide-Annualized-Calendar-Sales-Update/w2pb-icbu",
+      "name": "NYC Citywide Annualized Calendar Sales Update",
+      "publisher": "Department of Finance",
+      "query": {
+        "$order": ":id",
+        "$select": ":id as source_row_id,borough,sale_date,sale_price,building_class_category",
+        "$where": "sale_date >= '2019-01-01T00:00:00' AND sale_date < '2024-01-01T00:00:00'"
+      },
+      "retrieved_at_utc": "2026-11-27T21:46:19+00:00",
+      "rows_updated_at": 1781030005,
+      "rows_updated_at_utc": "2026-06-09T18:33:25+00:00",
+      "sha256": "0ce064cd13ea01ddbf177ab4abbd5c396a6d2b8a6dae699d5d6f827774ab839f",
+      "source_rows": 420423,
+      "view_last_modified_at": 1781029911,
+      "view_last_modified_at_utc": "2026-06-09T18:31:51+00:00"
+    },
+    "trees": {
+      "dataset_id": "uvpi-gqnh",
+      "endpoint": "https://data.cityofnewyork.us/resource/uvpi-gqnh.csv",
+      "landing_page": "https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh",
+      "name": "2015 Street Tree Census - Tree Data",
+      "publisher": "Department of Parks and Recreation (DPR)",
+      "query": {
+        "$order": ":id",
+        "$select": "tree_id,borocode,created_at,status,health,spc_common",
+        "$where": null
+      },
+      "retrieved_at_utc": "2026-11-27T21:46:39+00:00",
+      "rows_updated_at": 1507124486,
+      "rows_updated_at_utc": "2017-10-04T13:41:26+00:00",
+      "sha256": "53b15765359828eb556fcd77eb64801cfdbfb95c6997a389827d1ea0692dffb5",
+      "source_rows": 683788,
+      "view_last_modified_at": 1731421699,
+      "view_last_modified_at_utc": "2024-11-12T14:28:19+00:00"
+    }
+  },
+  "usage_terms": "https://www.nyc.gov/opendata/get-started/FAQs"
+}

@@ -1,0 +1,9 @@
+.work/
+.build-*/
+.download-*/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-*
+.DS_Store
+.venv-visuals/

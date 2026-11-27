@@ -1,0 +1,12 @@
+tree_id,borocode,created_at,status,health,spc_common
+1,1,2015-06-05T00:00:00.000,Alive,Good, Red   Maple 
+2,1,2016-02-05,Dead,,
+3,2,2015-07-03,Alive,Fair,Silver Linden
+4,3,,Stump,,
+5,5,2015-07-03,alive,poor,red maple
+1,1,2015-06-05,Alive,Poor,white oak
+0,1,2015-06-05,Alive,Good,white oak
+7,X,2015-06-05,Alive,Good,white oak
+8,1,2015-13-01,Alive,Good,white oak
+9,1,2015-06-05,Unmapped,Good,white oak
+10,1,2015-06-05,Alive,Extreme,white oak

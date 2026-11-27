@@ -1,0 +1,6 @@
+borough_id,borough_name,sale_period,property_transactions,tree_census_vintage,tree_census_records
+1,Manhattan,2019–2023,74465,2015,65423
+2,Bronx,2019–2023,24312,2015,85203
+3,Brooklyn,2019–2023,78788,2015,177293
+4,Queens,2019–2023,86819,2015,250551
+5,Staten Island,2019–2023,28698,2015,105318

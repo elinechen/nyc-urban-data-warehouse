@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "aggregate_reconciliation": "passed",
+    "borough_comparison_grain": "5 distinct boroughs",
+    "foreign_key_check": "passed",
+    "independent_median_groups": 25,
+    "quick_check": "ok"
+  },
+  "row_counts": {
+    "sales": {
+      "accepted": 293082,
+      "accepted_missing_by_field": {
+        "building_category": 0
+      },
+      "rejected": 127341,
+      "rejected_by_reason": {
+        "nonpositive_sale_price": 127341
+      },
+      "source": 420423
+    },
+    "trees": {
+      "accepted": 683788,
+      "accepted_missing_by_field": {
+        "health": 31616,
+        "observed_on": 0,
+        "species": 31619,
+        "status": 0
+      },
+      "rejected": 0,
+      "rejected_by_reason": {},
+      "source": 683788
+    }
+  },
+  "source_sha256": {
+    "sales": "0ce064cd13ea01ddbf177ab4abbd5c396a6d2b8a6dae699d5d6f827774ab839f",
+    "trees": "53b15765359828eb556fcd77eb64801cfdbfb95c6997a389827d1ea0692dffb5"
+  },
+  "sqlite_version": "3.43.2",
+  "warehouse_sha256": "d20edbc2eb5f642be5defeef23723c6b10a7d5e70c41d6a3ecbfbadcf0a67f1d"
+}
